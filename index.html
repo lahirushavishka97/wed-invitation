@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lahiru & Amali Wedding</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div id="flowers"></div>
+
+<nav>
+
+<div class="logo">
+Lahiru <span>&</span> Amali
+</div>
+
+<div class="menu-toggle">
+<i class="fa-solid fa-bars"></i>
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+<li><a href="#details">Details</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#rsvp">RSVP</a></li>
+
+</ul>
+
+</nav>
+
+<div id="progressBar"></div>
+
+<div id="loader">
+
+<div class="loader-heart">❤</div>
+
+<p>Loading...</p>
+
+</div>
+
+
+<header class="hero">
+
+<div class="overlay">
+
+<div class="hero-content">
+
+
+<h3>Save The Date</h3>
+<h1>
+
+Lahiru Shavishka Ariyawansha
+
+</h1>
+
+<div class="heart">
+
+❤
+
+</div>
+
+<h1>
+
+Amali Nimesha Rasangi
+
+</h1>
+
+<p>
+
+Together with our families
+
+invite you to celebrate our wedding
+
+</p>
+
+<h2>
+
+30 August 2026
+
+</h2>
+
+<div class="buttons">
+
+<a href="#rsvp" class="btn pink">
+
+RSVP
+
+</a>
+
+<a href="https://maps.app.goo.gl/Wf6XDivGFnuPoUEc9"
+
+target="_blank"
+
+class="btn white">
+
+View Venue
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="scroll">
+
+<i class="fa-solid fa-angle-down"></i>
+
+</div>
+
+</header>
+
+<!-- =========================
+     WEDDING DETAILS
+========================== -->
+
+<section id="details" class="details">
+
+<div class="wave-top"></div>
+
+<h2 class="section-title">Wedding Details</h2>
+
+<div class="details-container">
+
+<div class="card">
+
+<div class="icon">
+📅
+</div>
+
+<h3>Date</h3>
+
+<p>30 August 2026</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">
+🏨
+</div>
+
+<h3>Venue</h3>
+
+<p>Hotel Shyni,Hikkaduwa</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">
+💍
+</div>
+
+<h3>Poruwa Ceremony</h3>
+
+<p>11.30 a.m</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">
+📍
+</div>
+
+<h3>Location</h3>
+
+<a class="map-button"
+
+href="https://maps.app.goo.gl/Wf6XDivGFnuPoUEc9"
+
+target="_blank">
+
+Open Google Maps
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+COUNTDOWN
+========================== -->
+
+<section class="countdown">
+
+<h2 class="section-title">
+
+Countdown
+
+</h2>
+
+<div class="count-box">
+
+<div class="circle">
+
+<span id="days">
+
+00
+
+</span>
+
+<small>Days</small>
+
+</div>
+
+
+<div class="circle">
+
+<span id="hours">
+
+00
+
+</span>
+
+<small>Hours</small>
+
+</div>
+
+
+<div class="circle">
+
+<span id="minutes">
+
+00
+
+</span>
+
+<small>Minutes</small>
+
+</div>
+
+
+<div class="circle">
+
+<span id="seconds">
+
+00
+
+</span>
+
+<small>Seconds</small>
+
+</div>
+
+</div>
+
+</section>
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section id="gallery" class="gallery">
+
+    <h2 class="section-title">Our Memories</h2>
+
+    <div class="gallery-wrapper">
+
+        <button class="gallery-btn left">
+            &#10094;
+        </button>
+
+        <div class="gallery-track">
+
+            <img src="images/photo1.jpeg" alt="">
+            <img src="images/photo2.jpeg" alt="">
+            <img src="images/photo3.jpeg" alt="">
+            <img src="images/photo4.jpeg" alt="">
+            <img src="images/photo5.jpeg" alt="">
+
+        </div>
+
+        <button class="gallery-btn right">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+<!-- ===========================
+RSVP
+=========================== -->
+
+<section id="rsvp" class="rsvp">
+
+    <h2 class="section-title">RSVP</h2>
+
+    <p class="rsvp-text">
+        We would love to celebrate this special day with you.
+        Please confirm your attendance.
+    </p>
+
+    <form id="rsvpForm">
+
+        <input
+            type="text"
+            id="guestName"
+			name="guestName"
+            placeholder="Guest Name"
+            required>
+		<input
+            type="text"
+            id="contactNumber"
+			name="contactNumber"
+            placeholder="Contact Number"
+            required>	
+
+        <select id="attendance" name="attendance" required>
+
+            <option value="">
+                Will you attend?
+            </option>
+
+            <option value="Yes">
+                Yes
+            </option>
+
+            <option value="No">
+                No
+            </option>
+
+        </select>
+
+        <select id="liquor" name="liquor" required>
+
+            <option value="">
+                Liquor Required?
+            </option>
+
+            <option value="Yes">
+                Yes
+            </option>
+
+            <option value="No">
+                No
+            </option>
+
+        </select>
+
+        <label class="message-label">
+			Leave a Message (Optional)
+		</label>
+
+		<div class="message-box">
+			<textarea
+				id="message"
+				name="message">
+			</textarea>
+		</div>
+
+        <button type="submit">
+
+            Confirm Attendance
+
+        </button>
+
+    </form>
+
+</section>
+
+
+
+<footer>
+
+<h3>
+
+Lahiru  ❤️ Amali 
+
+</h3>
+
+<p>
+
+Thank you for being part of our journey.
+
+</p>
+
+</footer>
+
+
+
+<button id="topBtn">
+
+↑
+
+</button>
+
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox">
+
+    <span class="close">&times;</span>
+
+    <img class="lightbox-image">
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
