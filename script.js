@@ -186,6 +186,16 @@ behavior:"smooth"
 
 
 
+/* Contact Number - digits only, max 10 */
+
+const contactInput = document.getElementById("contactNumber");
+
+contactInput.addEventListener("input",()=>{
+
+contactInput.value = contactInput.value.replace(/\D/g,"").slice(0,10);
+
+});
+
 /* RSVP */
 
 /*document.getElementById("rsvpForm")
@@ -207,6 +217,18 @@ document.getElementById("rsvpForm")
 .addEventListener("submit",e=>{
 
 e.preventDefault();
+
+const number = contactInput.value.trim();
+
+if(!/^[0-9]{10}$/.test(number)){
+
+alert("Please enter a valid 10 digit contact number.");
+
+contactInput.focus();
+
+return;
+
+}
 
 fetch(scriptURL,{
 
