@@ -141,9 +141,9 @@ animation:fadeIn 2s;
 
 .hero-content h3{
 
-font-size:26px;
+font-size:clamp(15px,4vw,26px);
 
-letter-spacing:3px;
+letter-spacing:2px;
 
 font-weight:300;
 
@@ -155,15 +155,19 @@ margin-bottom:20px;
 
 font-family:Great Vibes;
 
-font-size:78px;
+font-size:clamp(32px,8vw,78px);
 
 font-weight:normal;
+
+line-height:1.15;
+
+word-wrap:break-word;
 
 }
 
 .heart{
 
-font-size:40px;
+font-size:clamp(26px,6vw,40px);
 
 color:#ff6b9d;
 
@@ -175,21 +179,21 @@ animation:pulse 1.8s infinite;
 
 .hero-content p{
 
-margin:25px auto;
+margin:20px auto;
 
-font-size:22px;
+font-size:clamp(14px,3vw,22px);
 
-line-height:1.8;
+line-height:1.4;
 
-max-width:700px;
+max-width:800px;
 
 }
 
 .hero-content h2{
 
-font-size:50px;
+font-size:clamp(28px,7vw,50px);
 
-margin-bottom:40px;
+margin-bottom:30px;
 
 color:#ffd76b;
 
@@ -211,13 +215,15 @@ flex-wrap:wrap;
 
 .btn{
 
-padding:15px 35px;
+padding:clamp(8px,2vw,10px) clamp(18px,4vw,25px);
 
 border-radius:50px;
 
 text-decoration:none;
 
-font-size:18px;
+font-size:clamp(14px,3vw,18px);
+
+white-space:nowrap;
 
 transition:.4s;
 
@@ -391,6 +397,24 @@ opacity:0;
 
 }
 
+/* Tablets and small laptops */
+
+@media(max-width:1024px){
+
+.hero-content{
+
+max-width:90%;
+
+}
+
+.details-container{
+
+gap:25px;
+
+}
+
+}
+
 /* Mobile */
 
 @media(max-width:768px){
@@ -413,21 +437,111 @@ font-size:28px;
 
 }
 
-.hero-content h1{
+.hero-content{
 
-font-size:48px;
-
-}
-
-.hero-content h2{
-
-font-size:36px;
+padding:15px;
 
 }
 
-.hero-content p{
+.buttons{
 
-font-size:18px;
+gap:12px;
+
+}
+
+.count-box{
+
+gap:18px;
+
+}
+
+.gallery-btn.left{
+
+left:5px;
+
+}
+
+.gallery-btn.right{
+
+right:5px;
+
+}
+
+}
+
+/* Small phones */
+
+@media(max-width:480px){
+
+.details,
+
+.countdown,
+
+.gallery,
+
+.rsvp{
+
+padding-left:5%;
+
+padding-right:5%;
+
+}
+
+.count-box{
+
+gap:12px;
+
+}
+
+.circle{
+
+width:clamp(80px,26vw,110px);
+
+height:clamp(80px,26vw,110px);
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+width:100%;
+
+}
+
+.btn{
+
+width:80%;
+
+text-align:center;
+
+}
+
+#rsvpForm input,
+
+#rsvpForm select,
+
+#rsvpForm textarea{
+
+padding:14px;
+
+font-size:15px;
+
+}
+
+footer h3{
+
+font-size:32px;
+
+}
+
+footer p{
+
+font-size:14px;
+
+padding:0 10px;
 
 }
 
@@ -442,9 +556,9 @@ background:#fffaf8;
 
 margin-top:-40px;
 
-border-radius:60px 60px 0 0;
+border-radius:40px 40px 0 0;
 
-padding:90px 8%;
+padding:clamp(50px,10vw,90px) 6%;
 
 position:relative;
 
@@ -456,13 +570,15 @@ z-index:5;
 
 font-family:Great Vibes;
 
-font-size:55px;
+font-size:clamp(32px,7vw,55px);
 
 text-align:center;
 
 color:#444;
 
-margin-bottom:60px;
+margin-bottom:clamp(30px,6vw,60px);
+
+padding:0 10px;
 
 }
 
@@ -480,7 +596,7 @@ gap:35px;
 
 background:white;
 
-padding:40px;
+padding:clamp(25px,5vw,40px);
 
 border-radius:25px;
 
@@ -500,7 +616,7 @@ transform:translateY(-10px);
 
 .icon{
 
-font-size:50px;
+font-size:clamp(36px,6vw,50px);
 
 margin-bottom:20px;
 
@@ -510,15 +626,17 @@ margin-bottom:20px;
 
 margin-bottom:15px;
 
-font-size:25px;
+font-size:clamp(20px,4vw,25px);
 
 }
 
 .card p{
 
-font-size:18px;
+font-size:clamp(15px,3vw,18px);
 
 color:#666;
+
+word-wrap:break-word;
 
 }
 
@@ -556,7 +674,7 @@ Countdown
 
 background:#fff;
 
-padding:90px 8%;
+padding:clamp(50px,10vw,90px) 6%;
 
 }
 
@@ -566,7 +684,7 @@ display:flex;
 
 justify-content:center;
 
-gap:35px;
+gap:clamp(15px,4vw,35px);
 
 flex-wrap:wrap;
 
@@ -574,11 +692,11 @@ flex-wrap:wrap;
 
 .circle{
 
-width:160px;
+width:clamp(100px,22vw,160px);
 
-height:160px;
+height:clamp(100px,22vw,160px);
 
-border:5px solid #ff5b95;
+border:4px solid #ff5b95;
 
 border-radius:50%;
 
@@ -604,7 +722,7 @@ transform:scale(1.08);
 
 .circle span{
 
-font-size:48px;
+font-size:clamp(24px,6vw,48px);
 
 font-weight:bold;
 
@@ -614,9 +732,9 @@ color:#ff4f8b;
 
 .circle small{
 
-font-size:18px;
+font-size:clamp(12px,2.5vw,18px);
 
-margin-top:10px;
+margin-top:8px;
 
 letter-spacing:1px;
 
@@ -629,7 +747,7 @@ Gallery
 
 .gallery{
 
-padding:90px 8%;
+padding:clamp(50px,10vw,90px) 6%;
 
 background:#fffaf8;
 
@@ -667,13 +785,13 @@ display:none;
 
 .gallery-track img{
 
-width:320px;
+width:min(320px,70vw);
 
-height:430px;
+height:min(430px,94vw);
 
 object-fit:cover;
 
-border-radius:25px;
+border-radius:20px;
 
 cursor:pointer;
 
@@ -699,9 +817,9 @@ top:50%;
 
 transform:translateY(-50%);
 
-width:55px;
+width:clamp(38px,8vw,55px);
 
-height:55px;
+height:clamp(38px,8vw,55px);
 
 border:none;
 
@@ -711,7 +829,7 @@ background:#ff4f8b;
 
 color:white;
 
-font-size:30px;
+font-size:clamp(18px,4vw,30px);
 
 cursor:pointer;
 
@@ -798,7 +916,7 @@ RSVP
 
 .rsvp{
 
-padding:100px 8%;
+padding:clamp(50px,10vw,100px) 6%;
 
 background:url(images/background.jpg);
 
@@ -846,9 +964,11 @@ color:#555;
 
 max-width:650px;
 
+width:100%;
+
 margin:auto;
 
-padding:40px;
+padding:clamp(20px,6vw,40px);
 
 background:rgba(255,255,255,.35);
 
@@ -918,7 +1038,7 @@ background:#e53474;
 
 footer{
 
-padding:50px;
+padding:clamp(30px,8vw,50px) 20px;
 
 background:#222;
 
